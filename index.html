@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박광기 | AI와 함께 세계를 춤추는 산골 소년</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap');
+
+        :root {
+            --pink-primary: #FFB6C1;
+            --pink-dark: #FF91A4;
+            --forest-green: #2D5A27;
+            --light-bg: #FFF5F6;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #fafafa;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        .pink-accent { color: var(--pink-dark); }
+        .bg-pink-soft { background-color: var(--pink-primary); }
+        
+        /* Profile Image Container 9:16 Ratio */
+        .profile-container {
+            aspect-ratio: 9 / 16;
+            width: 100%;
+            max-width: 400px;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            background-color: #eee;
+        }
+
+        .profile-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .section-card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .section-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #FF91A4, #2D5A27);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .floating-contact {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold pink-accent tracking-tighter">PARK KWANG KI</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:pink-accent transition">소개</a>
+                <a href="#story" class="hover:pink-accent transition">나의 이야기</a>
+                <a href="#vision" class="hover:pink-accent transition">비전</a>
+                <a href="#contact" class="hover:pink-accent transition">연락처</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="about" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <!-- Image Area (9:16) -->
+            <div class="w-full md:w-5/12 flex justify-center">
+                <div class="profile-container">
+                    <img src="me.png" alt="박광기 프로필 사진" onerror="this.src='https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80'; this.alt='이미지 경로(me.png)를 확인해주세요';">
+                </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="w-full md:w-7/12">
+                <span class="inline-block px-4 py-1 bg-pink-soft text-white text-sm rounded-full mb-4 font-bold">인생 2막, 새로운 도전</span>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    산골 소년의 호기심,<br>
+                    <span class="gradient-text">AI의 날개를 달고</span><br>
+                    세계를 춤추다
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    삼척의 첩첩산중에서 자라며 배운 도전정신과 지지 않는 상상력으로,<br>
+                    이제는 AI와 함께 전 세계를 누비는 '디지털 노마드'를 꿈꿉니다.<br>
+                    다정하고 책임감 있는 박광기의 여정에 함께해 주세요.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="px-8 py-3 bg-gray-900 text-white rounded-full font-medium hover:bg-gray-800 transition shadow-lg">함께 대화하기</a>
+                    <div class="flex items-center gap-4 ml-2">
+                        <span class="text-sm font-bold text-gray-400">MY COLOR:</span>
+                        <div class="w-8 h-8 rounded-full bg-[#FFB6C1] border-2 border-white shadow-sm" title="Pink"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats/Identity Section -->
+    <section class="bg-gray-50 py-20 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="section-card">
+                <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-mountain pink-accent text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">뿌리: 산골 소년</h3>
+                <p class="text-gray-500 text-sm">강원도 삼척 산중에서 얻은 가난의 지혜와 지독한 호기심</p>
+            </div>
+            <div class="section-card">
+                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-robot text-blue-500 text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">날개: AI 리터러시</h3>
+                <p class="text-gray-500 text-sm">언어의 장벽을 넘어 소통하기 위해 끊임없이 공부하는 열정</p>
+            </div>
+            <div class="section-card">
+                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-earth-americas text-green-600 text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">목표: 세계 여행자</h3>
+                <p class="text-gray-500 text-sm">먼훗날 죽음의 끝까지 함께할 가치를 찾아 떠나는 유람</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Values Section -->
+    <section id="story" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">내가 사랑하는 것들</h2>
+            <div class="w-16 h-1 bg-pink-400 mx-auto"></div>
+        </div>
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="flex gap-6">
+                <div class="flex-shrink-0 w-16 h-16 bg-white shadow-md rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-camera-retro text-2xl text-gray-400"></i>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-2">할머니와의 추억</h4>
+                    <p class="text-gray-600">고향 마을의 숲길, 할머니의 음식, 그리고 가족사진. 나를 지탱하는 소중한 자산입니다.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="flex-shrink-0 w-16 h-16 bg-white shadow-md rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-person-walking-luggage text-2xl text-gray-400"></i>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-2">여행의 즐거움</h4>
+                    <p class="text-gray-600">여행지에서, 혹은 산책 중에 자연의 아름다움을 감상하는 즐거움은 나의 가장 자유로운 모습입니다.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="flex-shrink-0 w-16 h-16 bg-white shadow-md rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-chess-board text-2xl text-gray-400"></i>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-2">바둑의 지혜</h4>
+                    <p class="text-gray-600">시간 가는 줄 모르고 몰입하는 바둑 한 판 속에서 인생의 수싸움과 겸손을 배웁니다.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="flex-shrink-0 w-16 h-16 bg-white shadow-md rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-book-open text-2xl text-gray-400"></i>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-2">끊임없는 지적 호기심</h4>
+                    <p class="text-gray-600">전국 방방곡곡을 돌아다니고 책을 읽으며 세상을 배우는 일은 나의 평생 과업입니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 bg-[#FFF5F6] text-gray-800 rounded-t-[3rem] border-t border-pink-100 shadow-inner">
+        <div class="max-w-6xl mx-auto flex flex-col items-center text-center">
+            <h2 class="text-4xl font-bold mb-4 text-gray-900">함께 가치를 나누고 싶습니다</h2>
+            <p class="text-gray-500 mb-16">새로운 인연은 언제나 환영입니다.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 w-full mb-16">
+                <div class="p-8 bg-white rounded-3xl shadow-sm border border-pink-50 hover:shadow-md transition">
+                    <div class="w-16 h-16 bg-pink-50 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-phone text-2xl pink-accent"></i>
+                    </div>
+                    <p class="text-xl font-bold mb-2">010-9818-0689</p>
+                    <p class="text-gray-500 text-sm">연락주시면 다정하게 받겠습니다</p>
+                </div>
+                <div class="p-8 bg-white rounded-3xl shadow-sm border border-pink-50 hover:shadow-md transition">
+                    <div class="w-16 h-16 bg-pink-50 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-envelope text-2xl pink-accent"></i>
+                    </div>
+                    <p class="text-xl font-bold mb-2">pkk9809@hanmail.net</p>
+                    <p class="text-gray-500 text-sm">소중한 제안은 언제나 환영합니다</p>
+                </div>
+                <div class="p-8 bg-white rounded-3xl shadow-sm border border-pink-50 hover:shadow-md transition">
+                    <div class="w-16 h-16 bg-pink-50 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-location-dot text-2xl pink-accent"></i>
+                    </div>
+                    <p class="text-xl font-bold mb-2">전국 방방곡곡</p>
+                    <p class="text-gray-500 text-sm">발길 닿는 곳이 나의 사무실입니다</p>
+                </div>
+            </div>
+
+            <div class="w-24 h-px bg-pink-200 mb-8"></div>
+            <p class="text-gray-400 text-sm leading-relaxed">
+                © 2024 Park Kwang Ki. All Rights Reserved. <br> 
+                <span class="font-medium">"성장하지 못한 채 늘어가는 성인이 되지 않겠습니다."</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Floating Action for Call -->
+    <a href="tel:010-9818-0689" class="floating-contact w-14 h-14 bg-pink-500 text-white rounded-full flex items-center justify-center shadow-2xl hover:bg-pink-600 transition-all md:hidden">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <script>
+        // Reveal animation on scroll
+        const reveal = () => {
+            const sections = document.querySelectorAll('.section-card, #contact .p-8');
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                if (sectionTop < window.innerHeight - 50) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', reveal);
+        window.onload = reveal;
+    </script>
+</body>
+</html>
